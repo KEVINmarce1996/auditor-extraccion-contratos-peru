@@ -1,0 +1,39 @@
+doc_id,campo,categoria,evidencia
+139475033,entidad,A_correcto,nombre equivalente (el OCDS antepone Gobierno Regional)
+139479561,entidad,A_correcto,nombre equivalente (unidad ejecutora)
+139479490,entidad,A_correcto,nombre equivalente
+152872606,entidad,A_correcto,nombre equivalente
+139475524,entidad,A_correcto,nombre equivalente
+139472406,entidad,A_correcto,nombre equivalente
+139537580,entidad,A_correcto,nombre equivalente
+139464546,entidad,A_correcto,nombre equivalente
+139478854,entidad,A_correcto,nombre equivalente (cambio de denominacion del programa)
+139487115,entidad,A_correcto,el documento lo celebra el Comando Logistico del Ejercito; el OCDS registra la Agencia de Compras (OCDS difiere del documento)
+139482236,entidad,ambiguo,Comando de Salud del Ejercito frente a Ejercito Peruano
+139478854,proveedor,A_correcto,mismo nombre con otro orden
+139537580,proveedor,ambiguo,el OCDS une dos razones sociales y Claude leyo solo la primera
+139473547,monto,A_correcto,el PDF dice 320300 y el OCDS 320000 (error del OCDS)
+139507140,monto,limite_protocolo,el monto esta en la pagina 6 (se leyeron 1-3 y la ultima)
+139490872,monto,limite_protocolo,el monto esta en la pagina 4; ademas el OCDS (3394450.8) es un tercio del total del contrato (10183352.40)
+139493249,monto,limite_protocolo,el monto esta en la pagina 4
+139478854,monto,ausente_correcto,el documento fija S/ 9000 mensuales y no un total explicito
+139507310,fecha_firma,A_correcto,el contrato dice 18 de julio de 2023 y el OCDS 2023-08-18 (error del OCDS)
+139517806,fecha_firma,A_correcto,el contrato dice 24 de agosto de 2023 y el OCDS 2023-08-23
+139486042,fecha_firma,ambiguo,orden de compra: fecha impresa 02/08 y OCDS 08-03
+139491775,fecha_firma,ambiguo,orden de compra: fecha impresa 14/08 y OCDS 08-15
+139479490,fecha_firma,ambiguo,orden de compra: fecha impresa 18/07 y OCDS 07-19
+139462784,fecha_firma,A_error,la orden de compra trae 13/06/2023 y Claude devolvio nulo
+139478854,fecha_firma,limite_protocolo,la firma esta en la pagina 8 de 20
+139481478,fecha_firma,limite_protocolo,la firma esta en la pagina 6 de 7
+139490872,fecha_firma,limite_protocolo,la firma esta en la pagina 22 de 23
+139487115,fecha_firma,limite_protocolo,la firma esta en la pagina 6 de 48 y dice 26 de junio de 2023; el OCDS dice 2023-08-04
+139489369,fecha_firma,ausente_correcto,no hay fecha de firma en el documento
+152677822,fecha_firma,ausente_correcto,no aparece fecha de firma en el documento completo
+152872606,fecha_firma,ausente_correcto,no aparece fecha de firma en el documento completo
+139475524,fecha_firma,ausente_correcto,no aparece fecha de firma en el documento completo
+139493630,ruc_proveedor,ausente_correcto,el RUC del OCDS no esta impreso en el documento
+139478854,ruc_proveedor,ausente_correcto,el RUC del OCDS no esta impreso en el documento
+139507140,moneda,limite_protocolo,la moneda aparece junto al monto en la pagina 6
+139478854,moneda,limite_protocolo,sin monto total en las paginas leidas
+139493249,moneda,limite_protocolo,la moneda aparece junto al monto en la pagina 4
+139471113,proveedor,A_correcto,Sociedad Anonima Cerrada y S.A.C. son la misma forma societaria
