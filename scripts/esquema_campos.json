@@ -1,0 +1,21 @@
+{
+  "titulo": "Salida esperada de un extractor de contratos",
+  "tipo": "object",
+  "propiedades": {
+    "doc_id": {"tipo": "string", "descripcion": "Codigo del documento del SEACE, igual al nombre del archivo doc_CODIGO.pdf"},
+    "entidad": {"tipo": ["string", "null"], "descripcion": "Entidad contratante"},
+    "proveedor": {"tipo": ["string", "null"], "descripcion": "Razon social o nombre del contratista"},
+    "ruc_proveedor": {"tipo": ["string", "null"], "descripcion": "RUC de 11 digitos del contratista; nulo si no esta impreso"},
+    "rucs_integrantes_consorcio": {"tipo": ["array", "null"], "items": {"tipo": "string"}, "descripcion": "RUC de cada integrante si el contratista es un consorcio"},
+    "monto": {"tipo": ["number", "null"], "descripcion": "Monto total del contrato, solo numero"},
+    "moneda": {"tipo": ["string", "null"], "enum": ["PEN", "USD", "EUR", "GBP", null]},
+    "fecha_firma": {"tipo": ["string", "null"], "descripcion": "AAAA-MM-DD; nulo si el documento no trae fecha de firma"},
+    "campos": {
+      "tipo": "object",
+      "descripcion": "Por cada campo anterior: pagina de donde se leyo y confianza de 0 a 1",
+      "ejemplo": {"monto": {"pagina": 1, "confianza": 0.95}}
+    }
+  },
+  "requeridos": ["doc_id", "entidad", "proveedor", "ruc_proveedor", "monto", "moneda", "fecha_firma", "campos"],
+  "regla": "Si un dato no aparece en el documento, devolver null. No inferir ni completar."
+}
