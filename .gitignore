@@ -1,0 +1,6 @@
+*.pdf
+*.jpg
+paginas/
+salida_A_*/
+__pycache__/
+.env
